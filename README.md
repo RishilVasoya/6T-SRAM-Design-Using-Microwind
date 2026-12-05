@@ -50,16 +50,7 @@ The SRAM cell consists of:
 - Physical layout: Implemented
 - Analog simulation: Performed
 - DRC: No design-rule errors reported
-- LVS: Pending independent verification
-
-## Future Improvements
-
-- Separate hold, read and write verification.
-- Complete LVS verification.
-- Analyze read and write delay.
-- Study Static Noise Margin (SNM).
-- Extend the design into a 4×4 SRAM memory array.
-
+  
 ## Author
 
 Rishil Vasoya
