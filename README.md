@@ -31,13 +31,6 @@ The SRAM cell consists of:
 2. Read Operation – Reads stored data through BL and BLB.
 3. Write Operation – Stores new data through the bit lines.
 
-## Tools Used
-
-- Microwind 3.0
-- CMOS Transistor-Level Design
-- Physical Layout Design
-- Analog Simulation
-
 ## Implementation Results
 
 - Developed the six-transistor SRAM physical layout.
